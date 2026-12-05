@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T00:57:51.636Z",
+  "generatedAt": "2026-12-05T15:31:20.830Z",
   "network": {
-    "holders": 791,
+    "holders": 790,
     "seatsTotal": 2000,
-    "enrolled": 1056,
-    "online": 767,
+    "enrolled": 1054,
+    "online": 756,
     "everWorked": 1161,
     "launchesLive": 981,
-    "jobsCompleted": 16979
+    "jobsCompleted": 16999
   },
   "launches": {
     "generatedAt": "2026-10-18T06:32:57.390Z",
